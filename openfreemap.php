@@ -2,7 +2,7 @@
 /*
 Plugin Name: OpenFreeMap
 Description: Add an OpenFreeMap widget via shortcode [openfreemap]
-Version:     0.3.0
+Version:     0.4.0
 Author:      Erwin Nindl
 Author URI:  https://nindl.net
 License:     MIT

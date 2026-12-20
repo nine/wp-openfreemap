@@ -22,7 +22,8 @@ document.querySelectorAll('.openfreemap').forEach((container) => {
       style: container.dataset.style,
       center: center,
       zoom: zoom,
-      container: container
+      container: container,
+      cooperativeGestures: navigator.maxTouchPoints > 0
     });
   } catch (error) {
     // MapLibre throws when WebGL is unavailable, leaving an empty box behind.
