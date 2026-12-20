@@ -6,8 +6,8 @@ Version:     0.4.0
 Author:      Erwin Nindl
 Author URI:  https://nindl.net
 License:     MIT
-Requires at least: 5.9
-Requires PHP: 7.4
+Requires at least: 7.1
+Requires PHP: 8.4
 Text Domain: openfreemap
 */
 

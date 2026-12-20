@@ -1,4 +1,16 @@
 /.git
 /.github
+/.gitattributes
+/ci
+/tests
+/fixtures
+node_modules
+/composer.json
+/composer.lock
+/package.json
+/package-lock.json
+/vendor/autoload.php
+/vendor/bin
+/vendor/composer
 .distignore
 .gitignore
